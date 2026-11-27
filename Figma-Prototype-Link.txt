@@ -1,0 +1,11 @@
+CampusFlow - Figma Prototype Link
+=================================
+
+Figma Make / Figma prototype URL:
+
+    (paste your link here)
+
+Notes:
+- The link was not available when this file was created, so it is left blank.
+- Replace the line above with the shared link from Figma.
+- Check that the sharing setting is "Anyone with the link can view".
