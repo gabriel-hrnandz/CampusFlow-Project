@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-labelledby="t d">
+  <title id="t">UNC CampusFlow logo</title>
+  <desc id="d">Green rounded square with a parking "P" mark next to the text UNC CampusFlow and the tagline Smarter mobility. Safer campus.</desc>
+  <rect width="360" height="96" rx="14" fill="#0c2248"/>
+  <rect x="16" y="16" width="64" height="64" rx="14" fill="#00c887"/>
+  <rect x="34" y="30" width="28" height="36" rx="5" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <path d="M44 56V40h8a5 5 0 0 1 0 10h-8" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="46" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">UNC CampusFlow</text>
+  <text x="96" y="68" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#82b6ee">SMARTER MOBILITY. SAFER CAMPUS.</text>
+</svg>

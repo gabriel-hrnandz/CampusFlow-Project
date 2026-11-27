@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="t">
+  <title id="t">CampusFlow mark</title>
+  <rect width="96" height="96" rx="22" fill="#00c887"/>
+  <rect x="26" y="20" width="44" height="56" rx="8" fill="none" stroke="#ffffff" stroke-width="7"/>
+  <path d="M42 62V36h12a8 8 0 0 1 0 16H42" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

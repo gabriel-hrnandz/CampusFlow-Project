@@ -1,0 +1,36 @@
+/*
+ * CampusFlow design tokens
+ * Values were taken from "CampusFlow Prototype/src/index.css".
+ * Use these as CSS custom properties when building new screens
+ * so the colors stay consistent with the prototype.
+ */
+:root {
+  /* Brand */
+  --cf-brand-green: #00c887;   /* logo mark */
+  --cf-primary-blue: #225cf4;  /* links and primary actions */
+
+  /* Navy / sidebar */
+  --cf-navy: #0c2248;          /* sidebar background */
+  --cf-navy-hover: #122f60;    /* sidebar hover */
+  --cf-navy-active: #2d56a8;   /* sidebar active accent */
+  --cf-sidebar-text: #97b7ea;  /* sidebar text */
+
+  /* Text and surfaces */
+  --cf-ink: #0c1f41;           /* main text */
+  --cf-page-bg: #f1f5fa;       /* page background */
+  --cf-surface: #ffffff;       /* cards */
+  --cf-border: #dce4ef;        /* card and input borders */
+
+  /* Alerts */
+  --cf-alert-red: #e94656;     /* notification badge, alerts */
+
+  /* Status badges */
+  --cf-status-normal-bg: #edf8f3;
+  --cf-status-normal-text: #24805e;
+  --cf-status-moderate-bg: #fff7df;
+  --cf-status-moderate-text: #a66a08;
+  --cf-status-heavy-bg: #fff0f0;
+
+  /* Typography */
+  --cf-font: Inter, Arial, sans-serif;
+}

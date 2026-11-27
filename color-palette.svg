@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t">
+  <title id="t">CampusFlow color palette</title>
+  <rect width="720" height="420" fill="#f1f5fa"/>
+  <text x="24" y="38" font-size="20" font-weight="700" fill="#0c1f41">CampusFlow Color Palette</text>
+  <text x="24" y="58" font-size="11" fill="#5d789f">Values taken from CampusFlow Prototype/src/index.css</text>
+
+  <!-- Row 1 -->
+  <rect x="24" y="80" width="128" height="72" rx="10" fill="#0c2248"/>
+  <text x="34" y="176" font-size="11" font-weight="700" fill="#0c1f41">Navy</text><text x="34" y="190" font-size="10" fill="#5d789f">#0c2248 · sidebar</text>
+
+  <rect x="168" y="80" width="128" height="72" rx="10" fill="#0c1f41"/>
+  <text x="178" y="176" font-size="11" font-weight="700" fill="#0c1f41">Ink</text><text x="178" y="190" font-size="10" fill="#5d789f">#0c1f41 · main text</text>
+
+  <rect x="312" y="80" width="128" height="72" rx="10" fill="#00c887"/>
+  <text x="322" y="176" font-size="11" font-weight="700" fill="#0c1f41">Brand Green</text><text x="322" y="190" font-size="10" fill="#5d789f">#00c887 · logo mark</text>
+
+  <rect x="456" y="80" width="128" height="72" rx="10" fill="#225cf4"/>
+  <text x="466" y="176" font-size="11" font-weight="700" fill="#0c1f41">Primary Blue</text><text x="466" y="190" font-size="10" fill="#5d789f">#225cf4 · links, actions</text>
+
+  <rect x="600" y="80" width="96" height="72" rx="10" fill="#e94656"/>
+  <text x="610" y="176" font-size="11" font-weight="700" fill="#0c1f41">Alert Red</text><text x="610" y="190" font-size="10" fill="#5d789f">#e94656</text>
+
+  <!-- Row 2 -->
+  <rect x="24" y="218" width="128" height="72" rx="10" fill="#122f60"/>
+  <text x="34" y="314" font-size="11" font-weight="700" fill="#0c1f41">Navy Hover</text><text x="34" y="328" font-size="10" fill="#5d789f">#122f60</text>
+
+  <rect x="168" y="218" width="128" height="72" rx="10" fill="#2d56a8"/>
+  <text x="178" y="314" font-size="11" font-weight="700" fill="#0c1f41">Navy Active</text><text x="178" y="328" font-size="10" fill="#5d789f">#2d56a8</text>
+
+  <rect x="312" y="218" width="128" height="72" rx="10" fill="#97b7ea"/>
+  <text x="322" y="314" font-size="11" font-weight="700" fill="#0c1f41">Sidebar Text</text><text x="322" y="328" font-size="10" fill="#5d789f">#97b7ea</text>
+
+  <rect x="456" y="218" width="128" height="72" rx="10" fill="#ffffff" stroke="#dce4ef"/>
+  <text x="466" y="314" font-size="11" font-weight="700" fill="#0c1f41">Surface / Border</text><text x="466" y="328" font-size="10" fill="#5d789f">#ffffff · #dce4ef</text>
+
+  <rect x="600" y="218" width="96" height="72" rx="10" fill="#f1f5fa" stroke="#dce4ef"/>
+  <text x="610" y="314" font-size="11" font-weight="700" fill="#0c1f41">Page BG</text><text x="610" y="328" font-size="10" fill="#5d789f">#f1f5fa</text>
+
+  <!-- Status badges -->
+  <text x="24" y="364" font-size="11" font-weight="700" fill="#0c1f41">Status badges</text>
+  <rect x="24" y="374" width="104" height="28" rx="14" fill="#edf8f3"/>
+  <text x="76" y="393" font-size="11" font-weight="600" text-anchor="middle" fill="#24805e">Normal</text>
+  <rect x="140" y="374" width="104" height="28" rx="14" fill="#fff7df"/>
+  <text x="192" y="393" font-size="11" font-weight="600" text-anchor="middle" fill="#a66a08">Moderate</text>
+  <rect x="256" y="374" width="104" height="28" rx="14" fill="#fff0f0"/>
+  <text x="308" y="393" font-size="11" font-weight="600" text-anchor="middle" fill="#e94656">Heavy</text>
+</svg>
